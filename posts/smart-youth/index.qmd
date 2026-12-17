@@ -2,34 +2,13 @@
 title: "SMART-Youth"
 author: "Isabelle van der Linden, Henk Schipper, Sanne Nijhof, Kors van der Ent"
 date: "2024-11-08"
+doi: https://doi.org/10.34894/FCBXSI
 categories: [WKZ, child health, chronic disease, cardiometabolic risk factors, atherosclerosis]
 execute:
   echo: false
 ---
 
-```{r}
-#| output: false
+For up-to-date information about this cohort, its study population and data collection, please refer to the HDSU catalogue: <https://catalogue.hdsu.nl/all/collections/SMART-Youth>
 
-library(readxl)
-library(knitr)
-smart_youth_metadata <- read_excel("smart-youth.xlsx")
-opts <- options(knitr.kable.NA = "")
-```
+The SMART-Youth study is a prospective, longitudinal cohort study including children with various chronic conditions followed up in the Wilhelmina Children’s Hospital. The primary objective of this study is to establish the effect of disease and lifestyle associated cardiovascular risk factors on preclinical atherosclerosis in children with a chronic condition, and follow this up over time.
 
-## Citation Metadata
-
-```{r}
-#| output: asis
-
-citation_metadata <- smart_youth_metadata[2:30, ]
-kable(citation_metadata, col.names = NULL)
-```
-
-## Dataset Terms
-
-```{r}
-#| output: asis
-
-terms_metadata <- smart_youth_metadata[37:44, ]
-kable(terms_metadata, col.names = NULL)
-```
